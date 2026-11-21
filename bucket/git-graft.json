@@ -1,0 +1,43 @@
+{
+  "version": "0.1.0",
+  "description": "Faster, lighter replacement for git worktree, built for coding agents",
+  "homepage": "https://github.com/mprync/git-graft",
+  "license": "MIT",
+  "depends": "git",
+  "architecture": {
+    "64bit": {
+      "url": "https://github.com/mprync/git-graft/releases/download/v0.1.0/git-graft-0.1.0-x86_64-pc-windows-msvc.zip",
+      "hash": "0c61c942f30eef423978abf5da8386af033b355740d868edeb2439348e28c51e",
+      "extract_dir": "git-graft-0.1.0-x86_64-pc-windows-msvc"
+    },
+    "arm64": {
+      "url": "https://github.com/mprync/git-graft/releases/download/v0.1.0/git-graft-0.1.0-aarch64-pc-windows-msvc.zip",
+      "hash": "4335f409391feb4b1145da28e5db87f6cf0e60d453cfd523ec3541a2355173ff",
+      "extract_dir": "git-graft-0.1.0-aarch64-pc-windows-msvc"
+    }
+  },
+  "bin": "git-graft.exe",
+  "checkver": {
+    "github": "https://github.com/mprync/git-graft"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://github.com/mprync/git-graft/releases/download/v$version/git-graft-$version-x86_64-pc-windows-msvc.zip",
+        "hash": {
+          "url": "https://github.com/mprync/git-graft/releases/download/v$version/SHA256SUMS",
+          "regex": "$sha256\\s+\\*?$basename"
+        },
+        "extract_dir": "git-graft-$version-x86_64-pc-windows-msvc"
+      },
+      "arm64": {
+        "url": "https://github.com/mprync/git-graft/releases/download/v$version/git-graft-$version-aarch64-pc-windows-msvc.zip",
+        "hash": {
+          "url": "https://github.com/mprync/git-graft/releases/download/v$version/SHA256SUMS",
+          "regex": "$sha256\\s+\\*?$basename"
+        },
+        "extract_dir": "git-graft-$version-aarch64-pc-windows-msvc"
+      }
+    }
+  }
+}
