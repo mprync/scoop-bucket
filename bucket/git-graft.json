@@ -1,19 +1,19 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Faster, lighter replacement for git worktree, built for coding agents",
   "homepage": "https://github.com/mprync/git-graft",
   "license": "MIT",
   "depends": "git",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/mprync/git-graft/releases/download/v0.3.0/git-graft-0.3.0-x86_64-pc-windows-msvc.zip",
-      "hash": "e1a51827f57279ac1bc248b5d261bb638284ea845ea3c98f55cbe2aed2446652",
-      "extract_dir": "git-graft-0.3.0-x86_64-pc-windows-msvc"
+      "url": "https://github.com/mprync/git-graft/releases/download/v0.4.0/git-graft-0.4.0-x86_64-pc-windows-msvc.zip",
+      "hash": "e23daa6bdc643cfb35f88c6efef4531f96d96ab8e88287100e1e85d03b29abef",
+      "extract_dir": "git-graft-0.4.0-x86_64-pc-windows-msvc"
     },
     "arm64": {
-      "url": "https://github.com/mprync/git-graft/releases/download/v0.3.0/git-graft-0.3.0-aarch64-pc-windows-msvc.zip",
-      "hash": "5365c50e1babfe08bae955a14f675279000b11e6f987bc974fc1088e8da2b401",
-      "extract_dir": "git-graft-0.3.0-aarch64-pc-windows-msvc"
+      "url": "https://github.com/mprync/git-graft/releases/download/v0.4.0/git-graft-0.4.0-aarch64-pc-windows-msvc.zip",
+      "hash": "a9cc8e913d0998b98818bd8cb596cbef9f83e4964f39e6f54d44f20744c7c41d",
+      "extract_dir": "git-graft-0.4.0-aarch64-pc-windows-msvc"
     }
   },
   "bin": "git-graft.exe",
